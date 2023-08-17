@@ -12,4 +12,4 @@
 
 ### **错误2**:Error while extracting text from image tesseract not installed not in vour PATH. See README file for information more.
 
-**解决方案**:识别jpg和png用到Tesseract OCR，需要安装Tesseract OCR引擎，见微信群exe文件，安装后找到Tesseract的安装路径如：C:\Program Files\Tesseract-OCR ，进而添加“系统变量”，找到名为Path的变量，添加 C:\Program Files\Tesseract-OCR，重启pycharm即可调用ocr
+**解决方案**:识别jpg和png用到Tesseract OCR，需要安装[Tesseract OCR引擎](https://digi.bib.uni-mannheim.de/tesseract/tesseract-ocr-w64-setup-5.3.1.20230401.exe)(这里是Windows系统的exe文件)，安装后找到Tesseract的安装路径如：C:\Program Files\Tesseract-OCR ，进而添加“系统变量”，找到名为Path的变量，添加 C:\Program Files\Tesseract-OCR，重启pycharm即可调用ocr
